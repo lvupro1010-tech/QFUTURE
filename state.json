@@ -1,41 +1,63 @@
 {
  "BTC_15m": {
-  "last_bar": 1795921200000,
-  "trade": null,
-  "last_sig": null,
+  "last_bar": 1795925700000,
+  "trade": {
+   "dir": -1,
+   "src": 1,
+   "entry": 59342.68,
+   "sl": 59452.89629786695,
+   "sl0": 59452.89629786695,
+   "tp1": 59177.35555319957,
+   "tp2": 59012.03110639915,
+   "risk": 110.21629786695121,
+   "tp1_hit": false,
+   "bar": 1795922100000
+  },
+  "last_sig": 1795922100000,
   "total_r": 0.0,
   "n": 0
  },
  "BTC_1h": {
-  "last_bar": 1795917600000,
+  "last_bar": 1795921200000,
   "trade": null,
   "last_sig": null,
   "total_r": 0.0,
   "n": 0
  },
  "ETH_15m": {
-  "last_bar": 1795921200000,
-  "trade": null,
-  "last_sig": null,
+  "last_bar": 1795925700000,
+  "trade": {
+   "dir": -1,
+   "src": 1,
+   "entry": 1645.01,
+   "sl": 1649.3873784085224,
+   "sl0": 1649.3873784085224,
+   "tp1": 1638.4439323872164,
+   "tp2": 1631.8778647744327,
+   "risk": 4.377378408522418,
+   "tp1_hit": false,
+   "bar": 1795922100000
+  },
+  "last_sig": 1795922100000,
   "total_r": 0.0,
   "n": 0
  },
  "ETH_1h": {
-  "last_bar": 1795917600000,
+  "last_bar": 1795921200000,
   "trade": null,
   "last_sig": null,
   "total_r": 0.0,
   "n": 0
  },
  "PAXG_15m": {
-  "last_bar": 1795921200000,
+  "last_bar": 1795925700000,
   "trade": null,
   "last_sig": null,
   "total_r": 0.0,
   "n": 0
  },
  "PAXG_1h": {
-  "last_bar": 1795917600000,
+  "last_bar": 1795921200000,
   "trade": null,
   "last_sig": null,
   "total_r": 0.0,
